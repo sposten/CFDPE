@@ -16,6 +16,8 @@ Part 1 covers fluids and their equations, and Part 2 turns them into arithmetic.
 
 ## Part 1: Fluids and the Equations That Run Them
 
+<style>p:has(> img) { break-after: avoid; page-break-after: avoid; }</style>
+
 ### 1. What CFD Is (And the 90-Second History Lesson)
 
 #### Why You'd Simulate a Fluid
