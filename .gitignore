@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+figures/cache/
+code/openfoam-cavity/postProcessing/
+.DS_Store
